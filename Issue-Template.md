@@ -6,7 +6,7 @@
 
 2. A short description of the issue
 
-3. A log file (Check your Logs folder)
+3. A log file (Check your Logs folder. If you are using Linux make sure you do sudo node index.js to ensure the log is created)
 
 4. Features that are affected by this bug
 
