@@ -7,4 +7,4 @@ A short description of the issue
 A log file (Check your Logs folder)
 Features that are effected by this bug
 
-Also Please try to type in standerd english
+Also, please try to type in standard english
