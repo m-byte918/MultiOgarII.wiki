@@ -1,8 +1,10 @@
 ## Welcome to the MultiOgar-Edited wiki!
 
-> Created by @Megabyte918
+> Server created by @Megabyte918
 
-> Collaborators: @AlexandriteErikParacelsus and @FantasyIsBae
+> Current Collaborator: @AlexandriteErikParacelsus
+
+> Old Collaborator (not collaborator anymore) : @FantasyIsBae
 
 MultiOgar-Edited is an updated fork of MultiOgar with many customizable features. This fork allows you to have your own minions, customize files to your liking, get updates from other people to apply to your own code, and more! Be imaginative with what you want to have in your Agar.io server. Skins have unfortunately been patched in the Agario client, however you can use the custom skins script to use any premium or custom skin you like!
 
