@@ -3,7 +3,9 @@
 > Server created by @Megabyte918
 
 > Current Collaborator: @AlexandriteErikParacelsus
+
 > Old Collaborator: @FantasyIsBae
+Fantasy used to be a collaborator, until he got removed the role.
 
 
 MultiOgar-Edited is an updated fork of MultiOgar with many customizable features. This fork allows you to have your own minions, customize files to your liking, get updates from other people to apply to your own code, and more! Be imaginative with what you want to have in your Agar.io server. Skins have unfortunately been patched in the Agario client, however you can use the custom skins script to use any premium or custom skin you like!
