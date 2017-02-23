@@ -6,6 +6,7 @@ We know that and are trying our best to improve the overall physics while mainta
 
 ## Perfect Popsplits
 ### Change these lines of code in Virus.js in order to increase/decrease the chance of popsplits
+```
 var v = c.isMoving ? 4 : 4.5; // If the player is being popsplited change v to a smaller value
 
 var exp = (Math.random() * (v - 3.33)) + 3.33;
@@ -16,6 +17,7 @@ exp = 2;
 
 //controls the size of the "big" cells that popout. decrease: increase the size of cells that popout. increase: decrease 
 the size of cells that popout
+```
 
 ## Client-Related Issues
 ### These include but, not limited to:
