@@ -10,4 +10,4 @@
 3. Steps to duplicate the issue
 4. A log file (Check your log folder - Make sure you run Multi-Ogar-Edited as Admin/root so the log file will save)
 
-# Please make Issues using Standard English. If we cannot understand you, we cannot help you!
+# Also, please try to type in standard English. If we cannot understand you, we cannot help you!
