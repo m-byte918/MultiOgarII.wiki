@@ -3,7 +3,6 @@
 # Before an issue is made submitted make sure:
 1. You're running the latest version
 2. That your issue is typed in plain English
-3. Your issue has a label (Bug, Question, etc...)
 
 ## Content to include:
 
