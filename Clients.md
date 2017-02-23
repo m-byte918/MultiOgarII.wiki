@@ -8,7 +8,7 @@
 ----------------------------------------------------------------------------------------------------------------------------
 ## Other clients:
 ### nbk.io/?ip=[IP]:[Port]
-### ~~c0nsume.me/private4.php?ip=[IP]:[Port]~~ Seems 
+### ~~c0nsume.me/private4.php?ip=[IP]:[Port]~~ Seems offline
 ### astr.io/?ip=[IP]:[Port]
 ### ogar.mivabe.nl/?ip=[IP]:[Port]
 ### old.ogarul.io/?ip=[IP]:[Port]
