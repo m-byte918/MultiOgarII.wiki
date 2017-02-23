@@ -1,6 +1,8 @@
 # Title: {State of Issue} -- Crash/Bug -- {Description}
 
-## Before you make a issue: Make sure it is in the latest version of Multi-Ogar-Edited
+# Before an issue is made submitted make sure:
+1. You are running the latest version
+2. That your issue is typed in plain English
 
 ## Content to include:
 
@@ -10,4 +12,3 @@
 3. Steps to duplicate the issue
 4. A log file (Check your log folder - Make sure you run Multi-Ogar-Edited as Admin/root so the log file will save)
 
-# Also, please try to type in standard English. If we cannot understand you, we cannot help you!
