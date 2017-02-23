@@ -1,4 +1,4 @@
-# Title: {What State is the error?} --- Crash / Bug --- {Description}
+# Title: {State of Error} --- Crash/Bug --- {Description}
 
 ## Content to include:
 
