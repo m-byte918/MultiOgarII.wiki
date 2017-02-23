@@ -27,11 +27,11 @@ the size of cells that popout
 
 4. And of course, the abomination of Multi-Ogar-Edited: Skins!
 
- Unfortunately, Skins were patched in the vanilla client and are now client-sided. Miniclip even managed to block you from   using a skin so others can see.
+ Unfortunately, skins were patched in the vanilla client and are now client-sided. Miniclip even managed to block you from   using a skin so others can see.
 
 ## [FATAL] TypeError: Cannot read property 'destroy' of null.
 
- As a result of the ws module updating this "bug" was created. If you do not have the latest version of Multi-Ogar-Edited.
+ As a result of the ws module updating this "bug" was created. If you do not have the latest version of MultiOgar-Edited.
 
  It is recommended you do so. As several bugs were fixed in https://github.com/Megabyte918/MultiOgar-Edited/pull/446
 
