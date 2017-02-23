@@ -27,7 +27,7 @@ the size of cells that popout
 
 3. Most/Any protocol Modification
 
-4. And of course, the abomination of Multi-Ogar-Edited: Skins!
+4. And of course, the abomination of MultiOgar-Edited: Skins!
 
  Unfortunately, skins were patched in the vanilla client and are now client-sided. Miniclip even managed to block you from   using a skin so others can see.
 
