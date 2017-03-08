@@ -1,15 +1,11 @@
-# What are the different clients that are available for my private server?
-## To play on your server;
-### Public -> Replace [IP] to your public server IP and the [Port] with your server port!
-### Private -> replace [IP] with either `127.0.0.1` or `localhost` then change the [Port] to your server port!
-----------------------------------------------------------------------------------------------------------------------------
-## Agar client:
-### agar.io/?ip=[IP]:[Port]
-----------------------------------------------------------------------------------------------------------------------------
-## Other clients:
-### nbk.io/?ip=[IP]:[Port]
-### ~~c0nsume.me/private4.php?ip=[IP]:[Port]~~ Seems offline
-### astr.io/?ip=[IP]:[Port]
-### ogar.mivabe.nl/?ip=[IP]:[Port]
-### old.ogarul.io/?ip=[IP]:[Port]
-### Cigar Project --> https://github.com/CigarProject/Cigar
+# Clients
+To play on a client, you'll need a client compatible with any of the supporting protocols of MultiOgar-Edited. Simply replace [IP] with your server's IP and [PORT] with your server's port. Localhost can be used if you are doing it locally on the PC itself.
+
+Website | Protocol
+--- | ---
+agar.io/?ip=[IP]:[PORT] | 11
+old.ogarul.io/?ip=[IP]:[Port] | 4
+ogar.mivabe.nl/?ip=[IP]:[Port] | 5
+cell.sh/?ip=127.0.0.1:443 | 5 (Custom)
+
+Want to host the project yourself? https://github.com/CigarProject/Cigar is a self-hosted Agar.io client under protocol 5.
