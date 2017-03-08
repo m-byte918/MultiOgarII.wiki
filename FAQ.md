@@ -37,6 +37,9 @@ the size of cells that popout
 
  It is recommended you do so. As several bugs were fixed in https://github.com/Megabyte918/MultiOgar-Edited/pull/446
 
+## SyntaxError: Use of const in strict mode.
+ This can be fixed by updating your nodejs version to the latest. See here: https://github.com/JaraLowell/OgarServ/issues/172#issuecomment-279242778
+
 ## Add this. Add that.
  The main goal of this project is to enable a lag free environment for players to enjoy.
 
