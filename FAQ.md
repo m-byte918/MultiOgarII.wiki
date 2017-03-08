@@ -12,7 +12,7 @@ var exp = (Math.random() * (v - 3.33)) + 3.33;
 ## Client-Related Issues
 We can't help with client sided issues. You'd have to ask the people that made your client for information on that.
 
-## [FATAL] TypeError: Cannot read property 'destroy' of null.
+## TypeError: Cannot read property 'destroy' of null.
 Fixed in https://github.com/Megabyte918/MultiOgar-Edited/pull/446.
 
 ## SyntaxError: Use of const in strict mode.
