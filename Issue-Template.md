@@ -1,16 +1,16 @@
-# Title: {State of Issue} -- Crash/Bug -- {Description}
+Title:
+```
+State of issue. - Quick description.
+```
 
-# Before an issue is made submitted make sure:
-1. You're running the latest version or somewhat recent
-2. That your issue is typed in plain English
-3. That your issue is not off-Topic and is related to the project
-4. That the bug still exists in the latest version
+Body:
+```
+Things to watch out for:
+ 1. You are using the latest version of MultiOgar.
+ 2. Issue has to be in English.
+ 3. Issue is not off-topic, and is related to the project.
 
-## Content to include:
-
-1. A reference to the version of MultiOgar-Edited tested on. + Last commit from when you download MultiOgar-Edited (if you can)
-2. If this bug is new, Make sure you include the date of your first experience with the bug and the version
-2. A short description of the issue
-3. Steps to duplicate the issue
-4. A log file (Check your log folder - Make sure you run MultiOgar-Edited as Admin/root so the log file will save)
-
+Things to include:
+ 1. Description of the error, make sure it is something we can reproduce.
+ 2. Any logs if there is crashing happening.
+```
