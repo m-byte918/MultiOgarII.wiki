@@ -1,4 +1,3 @@
-# Clients
 To play on a client, you'll need a client compatible with any of the supporting protocols of MultiOgar-Edited. Simply replace [IP] with your server's IP and [PORT] with your server's port. Localhost can be used if you are doing it locally on the PC itself.
 
 Website | Protocol
