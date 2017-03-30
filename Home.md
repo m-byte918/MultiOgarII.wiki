@@ -6,4 +6,4 @@ You can also make your server public for other people to play on it! Just either
 ## Creating issues.
 If the user makes either an invalid or client-sided issue or duplicate, the issue will be closed. If the issue is valid then it will most likely be resolved. Please see: https://github.com/Megabyte918/MultiOgar-Edited/wiki/Issue-Template before you make an issue.
 
-### Developer at start = @AlexHGaming. Being developed by other people! AlexHGamng started development of the wiki so thanks to him!
+#### Developer at start = @AlexHGaming. Being developed by other people! AlexHGaming started development of the wiki so big shoutout to him!
