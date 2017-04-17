@@ -13,7 +13,7 @@ var exp = (Math.random() * (v - 3.33)) + 3.33;
 We can't help with client sided issues. You'd have to ask the people that made your client for information on that.
 
 ## TypeError: Cannot read property 'destroy' of null.
-Fixed in https://github.com/Megabyte918/MultiOgar-Edited/pull/446.
+Fixed in https://github.com/Megabyte918/MultiOgar-Edited/pull/446/commits/2e0341784f662b11550e396ff2445d28f0ea06f9.
 
 ## SyntaxError: Use of const in strict mode.
 Requires Node.js Update: https://github.com/JaraLowell/OgarServ/issues/172#issuecomment-279242778
