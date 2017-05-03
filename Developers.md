@@ -1,7 +1,7 @@
-At the moment, the owner and collaborators are:
+The developers at the time of writing are:
 
 Megabyte918 (**Owner**)
 
 MastaCoder (**Collaborator**)
 
-If you want help on something specific, you can **DM** one of them through gmail, or something else, and they should respond to you if they have time! Just **don't** spam them...
+Private messaging will (probably) not get a response, if you find an issue in the system use the Issues tracker in this repo. 
