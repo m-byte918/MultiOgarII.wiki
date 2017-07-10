@@ -19,8 +19,7 @@ Fixed in https://github.com/Megabyte918/MultiOgar-Edited/pull/446.
 Requires Node.js Update: https://github.com/JaraLowell/OgarServ/issues/172#issuecomment-279242778
 
 ## Now that unshift is replaced with push, popsplits hardly work! Help?
-We're working on a fix for this, so please stop pestering us with popsplit issues, as this is the issue with popsplits, even if you had 5000 max pieces, you would still have the chances of ending in 2 pieces. We're trying to fix it! We added unshift because we focus more about doublesplitting than popsplitting, if you want popsplits and pushsplits back you have to:
-change
+We're working on a fix for this, so please stop pestering us with popsplit issues, as this is the issue with popsplits, even if you had 5000 max pieces, you would still have the chances of ending in 2 pieces. We're trying to fix it! We added unshift because we focus more about doublesplitting than popsplitting, if you want popsplits and pushsplits back you have to change:
 ```javascript
 PlayerCell.prototype.onAdd = function (gameServer) {
     // Add to player nodes list
@@ -28,7 +27,8 @@ PlayerCell.prototype.onAdd = function (gameServer) {
     this.owner.cells.push(this);
     this.owner.socket.packetHandler.sendPacket(new Packet.AddNode(this.owner, this));
     this.gameServer.nodesPlayer.unshift(this);
-};```
+};
+```
 to
 ```javascript
 PlayerCell.prototype.onAdd = function (gameServer) {
@@ -37,7 +37,8 @@ PlayerCell.prototype.onAdd = function (gameServer) {
     this.owner.cells.push(this);
     this.owner.socket.packetHandler.sendPacket(new Packet.AddNode(this.owner, this));
     this.gameServer.nodesPlayer.push(this);
-};```
+};
+```
 
 
 ## Add this. Add that.
