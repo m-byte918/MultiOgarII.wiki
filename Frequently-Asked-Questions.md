@@ -2,11 +2,15 @@
 We know that and are trying our best to improve the overall physics while maintaining a great performance.
 
 ## Perfect Popsplits
-Change these lines of code in Entity/Virus.js in order to increase/decrease the chance of popsplits. (Play around with the numbers until you get something great!
+To make easier popsplits, mess with these physics for whatever you like to your standards:
 
 ```javascript
-var v = c.isMoving ? 4 : 4.5;
-var exp = (Math.random() * (v - 3.33)) + 3.33;
+var exp = Math.random() * (4.5 - 3.33) + 3.33;
+        while (threshold / exp > 24) {
+            threshold /= exp;
+            exp = 1.9;
+            big.push(threshold >> 0);
+        }
 ```
 
 ## Client-Related Issues
