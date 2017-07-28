@@ -8,7 +8,7 @@ To make easier popsplits, mess with these physics for whatever you like to your 
 var exp = Math.random() * (4.5 - 3.33) + 3.33;
         while (threshold / exp > 24) {
             threshold /= exp;
-            exp = 1.9;
+            exp = 2;
             big.push(threshold >> 0);
         }
 ```
