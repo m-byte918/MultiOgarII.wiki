@@ -43,7 +43,14 @@ PlayerCell.prototype.onAdd = function (gameServer) {
     this.gameServer.nodesPlayer.push(this);
 };
 ```
-
-
+## Show minions in leaderboard
+If you want to show minions in leaderboard, modify the line #28 from gamemode FFA.js or your gamemode custom with base (https://github.com/Megabyte918/MultiOgar-Edited/blob/master/src/gamemodes/FFA.js#L28), and this.
+```javascript
+player.socket.isConnected == false || player.isMi)
+```
+to
+```javascript
+player.socket.isConnected == false)
+```
 ## Add this. Add that.
 The main goal of this project is to enable a lag free environment for players to enjoy. What's the point of so many features if you can't use them? Adding features is like having a droplet of water coming out of your facquet every second. Eventually those features will add up to insane lag
