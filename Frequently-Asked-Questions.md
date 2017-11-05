@@ -55,7 +55,7 @@ player.socket.isConnected == false)
 
 ## How to login?
 
-edit ./src/enum/userRoles.json - change password and ip. Or leave blank ip if you don't want to restrict another. Then ./run/console-plus.js , connect to game and type /login {YOURPASSWORD} in game chat
+edit ./src/enum/userRoles.json - change password and ip. Or leave blank ip if you don't want to restrict another. Then open your server , connect to game and type `/login password` in the chat
 
 ## Add this. Add that.
 The main goal of this project is to enable a lag free environment for players to enjoy. What's the point of so many features if you can't use them? Adding features is like having a droplet of water coming out of your facquet every second. Eventually those features will add up to insane lag
