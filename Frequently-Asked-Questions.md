@@ -5,7 +5,7 @@ We know that and are trying our best to improve the overall physics while mainta
 We can't help with client sided issues. You'd have to ask the people that made your client for information on that.
 
 ## SyntaxError: Use of const in strict mode.
-Requires Node.js Update: https://github.com/JaraLowell/OgarServ/issues/172#issuecomment-279242778
+Please update NodeJS
 
 ## Show minions in leaderboard
 If you want to show minions in leaderboard, modify the line #28 from gamemode FFA.js or your gamemode custom with base (https://github.com/Megabyte918/MultiOgar-Edited/blob/master/src/gamemodes/FFA.js#L28), and this.
