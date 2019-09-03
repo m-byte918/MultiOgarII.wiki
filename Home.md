@@ -1,4 +1,3 @@
-MultiOgar-Edited is an updated fork of MultiOgar with many customizable features. This fork allows you to have your own minions, customize files to your liking, get updates from other people to apply to your own code, and more!
+# Welcome to MultiOgarII!
+MultiOgarII is a fork of the original [MultiOgar](https://github.com/Barbosik/MultiOgar), it aims to improve the work of its original creator and provide an overall ease of use.
 
-## Going Public!
-You can also make your server public for other people to play on it! Just either port forward (Recommended.) or use a VPS to make it public. Check out https://portforward.com/ for information on your router and port forwarding.
